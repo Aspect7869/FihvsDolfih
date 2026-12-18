@@ -2,7 +2,7 @@
 
 A browser-playable predator–prey simulation where both a school of fish (**Fih**) and a hunting dolphin (**Dolfih**) co-evolve from scratch using pure **NumPy** neuroevolution—no PyTorch, TensorFlow, or backpropagation—and run at 60 FPS in vanilla **HTML5 Canvas + JavaScript**.
 
-**[Play Live on GitHub Pages](https://aspect7869.github.io/FishSchool/)**
+**[Play Live on GitHub Pages](https://aspect7869.github.io/FitvsDolfih/)**
 
 ---
 
