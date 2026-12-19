@@ -1,7 +1,7 @@
 # Fih vs Dolfih — Co-Evolutionary Neuroevolution Ocean
 
 A browser-playable predator–prey simulation where both a school of fish (**Fih**) and a hunting dolphin (**Dolfih**) co-evolve from scratch using pure **NumPy** neuroevolution—no PyTorch, TensorFlow, or backpropagation—and run at 60 FPS in vanilla **HTML5 Canvas + JavaScript**.
-PS : This is a load project, i.e., it solves no real problem and was built by me purely because I was bored. The js and html was generated using antigravity, meanwhile the python script was built completely by me.
+PS : This is a loafproject, i.e., it solves no real problem and was built by me purely because I was bored. The js and html was generated using antigravity, meanwhile the python script was built completely by me.
 
 **[Play Live on GitHub Pages](https://aspect7869.github.io/FitvsDolfih/)**
 
